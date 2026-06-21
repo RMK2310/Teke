@@ -1,0 +1,298 @@
+customerID,gender,tenure,MonthlyCharges,TotalCharges,Contract,PaymentMethod,ClusterName,ChurnProbability,LTV
+5150-ITWWB,Male,3,94.85,335.75,Month-to-month,Electronic check,High-Spend Mid-term,0.8470740263613593,3032.69485428051
+2545-EBUPK,Female,2,84.05,186.05,Month-to-month,Electronic check,High-Spend Mid-term,0.8178295967919341,2687.3801001821494
+6630-UJZMY,Female,4,83.25,308.05,Month-to-month,Electronic check,High-Spend Mid-term,0.8120985807725117,2661.8012295081967
+8161-QYMTT,Male,7,94.1,701.3,Month-to-month,Electronic check,High-Spend Mid-term,0.8118005459963783,3008.7146630236793
+4912-PIGUY,Female,1,84.6,84.6,Month-to-month,Electronic check,High-Spend Mid-term,0.7977721936172236,2704.9655737704916
+3489-HHPFY,Female,2,84.05,134.05,Month-to-month,Electronic check,High-Spend Mid-term,0.7963169158364456,2687.3801001821494
+6350-XFYGW,Male,4,94.75,422.4,Month-to-month,Electronic check,High-Spend Mid-term,0.7950493876042756,3029.497495446266
+3320-VEOYC,Male,14,95.6,1273.3,Month-to-month,Electronic check,High-Spend Mid-term,0.7947737247104956,3056.6750455373403
+7668-XCFYV,Female,17,92.55,1614.7,Month-to-month,Electronic check,High-Spend Mid-term,0.7923404868103614,2959.155601092896
+7577-SWIFR,Male,1,89.25,89.25,Month-to-month,Electronic check,High-Spend Mid-term,0.7920295489875402,2853.6427595628415
+0187-QSXOE,Male,7,89.0,605.45,Month-to-month,Electronic check,High-Spend Mid-term,0.7894332860401091,2845.6493624772315
+4847-TAJYI,Female,6,89.35,567.8,Month-to-month,Electronic check,High-Spend Mid-term,0.7885521004294965,2856.8401183970855
+7225-CBZPL,Male,17,94.8,1563.9,Month-to-month,Electronic check,High-Spend Mid-term,0.7864561690919118,3031.096174863388
+4927-WWOOZ,Male,2,91.45,171.45,Month-to-month,Electronic check,High-Spend Mid-term,0.7864257180455884,2923.9846539162113
+5935-FCCNB,Female,17,94.2,1608.15,Month-to-month,Electronic check,High-Spend Mid-term,0.7833613713106163,3011.9120218579237
+4115-NZRKS,Female,7,89.15,574.35,Month-to-month,Electronic check,High-Spend Mid-term,0.7809249351257147,2850.4454007285976
+8739-XNIKG,Female,5,84.0,424.75,Month-to-month,Electronic check,High-Spend Mid-term,0.7789352926629363,2685.781420765027
+6969-MVBAI,Female,9,90.1,816.8,Month-to-month,Electronic check,High-Spend Mid-term,0.7736049357023869,2880.820309653916
+3452-GWUIN,Female,19,94.95,1760.25,Month-to-month,Electronic check,High-Spend Mid-term,0.7726435731344832,3035.892213114754
+3318-NMQXL,Male,3,92.0,266.8,Month-to-month,Electronic check,High-Spend Mid-term,0.7723712341969041,2941.570127504554
+7398-SKNQZ,Female,3,94.9,273.2,Month-to-month,Electronic check,High-Spend Mid-term,0.7646968104156185,3034.2935336976325
+0916-QOFDP,Female,14,95.8,1346.3,Month-to-month,Electronic check,High-Spend Mid-term,0.7579956606026923,3063.0697632058286
+3096-GKWEB,Male,18,94.75,1691.9,Month-to-month,Electronic check,High-Spend Mid-term,0.7571953109147489,3029.497495446266
+2215-ZAFGX,Male,9,85.5,791.7,Month-to-month,Electronic check,High-Spend Mid-term,0.7561733516203025,2733.7418032786886
+1941-HOSAM,Male,1,90.1,90.1,Month-to-month,Electronic check,High-Spend Mid-term,0.7533472115949852,2880.820309653916
+9957-YODKZ,Male,6,80.8,457.1,Month-to-month,Electronic check,High-Spend Mid-term,0.7509110683318925,2583.465938069217
+4273-MBHYA,Female,1,89.35,89.35,Month-to-month,Electronic check,High-Spend Mid-term,0.7485564961283895,2856.8401183970855
+7439-DKZTW,Male,1,80.55,80.55,Month-to-month,Electronic check,High-Spend Mid-term,0.747985371227622,2575.4725409836065
+8087-LGYHQ,Male,9,94.05,811.65,Month-to-month,Electronic check,High-Spend Mid-term,0.7425640121967565,3007.115983606557
+3462-BJQQA,Female,6,89.75,552.65,Month-to-month,Electronic check,High-Spend Mid-term,0.7398865501697218,2869.629553734062
+7402-EYFXX,Male,26,93.6,2404.1,Month-to-month,Electronic check,High-Spend Mid-term,0.7396669786709087,2992.727868852459
+1173-XZPYF,Female,11,89.2,990.3,Month-to-month,Electronic check,High-Spend Mid-term,0.738679038039294,2852.04408014572
+8622-ZLFKO,Female,6,90.75,512.25,Month-to-month,Electronic check,High-Spend Mid-term,0.7379965429303738,2901.603142076503
+4060-LDNLU,Male,7,96.2,639.7,Month-to-month,Electronic check,High-Spend Mid-term,0.7379645547997492,3075.859198542805
+5956-YHHRX,Male,21,104.35,2271.85,Month-to-month,Electronic check,High-Spend Mid-term,0.7374752796645582,3336.4439435336976
+9919-KNPOO,Female,21,94.3,1948.35,Month-to-month,Electronic check,High-Spend Mid-term,0.7373017327815228,3015.1093806921676
+2789-HQBOU,Male,3,80.35,253.8,Month-to-month,Electronic check,High-Spend Mid-term,0.7369285401355726,2569.077823315118
+0365-BZUWY,Male,17,102.55,1742.5,Month-to-month,Electronic check,High-Spend Mid-term,0.7357345346391345,3278.891484517304
+9290-SHCMB,Female,13,96.85,1235.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7355166647888429,3096.6420309653913
+2985-FMWYF,Female,23,93.5,2341.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7343826050322164,2989.530510018215
+5382-SOYZL,Male,22,95.1,2162.6,Month-to-month,Electronic check,High-Spend Mid-term,0.7341719645050149,3040.6882513661203
+2123-AGEEN,Female,7,84.35,609.65,Month-to-month,Electronic check,High-Spend Mid-term,0.7334151227926986,2696.9721766848816
+5348-CAGXB,Male,12,89.55,1021.75,Month-to-month,Electronic check,High-Spend Mid-term,0.7329535521768777,2863.2348360655737
+9402-ORRAH,Female,15,91.5,1400.3,Month-to-month,Electronic check,High-Spend Mid-term,0.7325818838583824,2925.5833333333335
+6357-JJPQT,Female,3,80.5,232.35,Month-to-month,Electronic check,High-Spend Mid-term,0.7313166437425078,2573.8738615664847
+7858-GTZSP,Female,12,86.55,1066.9,Month-to-month,Electronic check,High-Spend Mid-term,0.731213422327864,2767.3140710382513
+9094-AZPHK,Female,15,100.15,1415.0,Month-to-month,Electronic check,High-Spend Mid-term,0.7310599045654133,3202.1548724954464
+2876-GZYZC,Female,13,85.95,1215.65,Month-to-month,Electronic check,High-Spend Mid-term,0.7302795107417303,2748.129918032787
+2371-JQHZZ,Male,24,93.0,2248.05,Month-to-month,Electronic check,High-Spend Mid-term,0.7301377719529069,2973.5437158469945
+4929-XIHVW,Male,2,95.5,181.65,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.7295514439695441,3053.4776867030964
+9360-OMDZZ,Male,24,94.1,2322.85,Month-to-month,Electronic check,High-Spend Mid-term,0.7253388130541446,3008.7146630236793
+8875-AKBYH,Male,20,84.35,1745.2,Month-to-month,Electronic check,High-Spend Mid-term,0.7233762899777788,2696.9721766848816
+3338-CVVEH,Male,12,94.55,1173.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7184779916182129,3023.1027777777776
+5995-SNNEW,Male,23,104.45,2184.85,Month-to-month,Electronic check,High-Spend Mid-term,0.7169112303957077,3339.641302367942
+4395-PZMSN,Male,5,85.55,408.5,Month-to-month,Electronic check,High-Spend Mid-term,0.7167318275568231,2735.3404826958104
+1628-BIZYP,Male,1,85.0,85.0,Month-to-month,Electronic check,High-Spend Mid-term,0.7154568104334315,2717.755009107468
+1200-TUZHR,Female,8,85.2,695.75,Month-to-month,Electronic check,High-Spend Mid-term,0.715220114634282,2724.1497267759564
+8242-SOQUO,Female,5,84.7,392.5,Month-to-month,Electronic check,High-Spend Mid-term,0.7151836316739631,2708.162932604736
+1960-UYCNN,Male,10,95.25,1021.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7148642397929807,3045.4842896174864
+6734-GMPVK,Male,5,105.3,550.6,Month-to-month,Electronic check,High-Spend Mid-term,0.7139920625618122,3366.8188524590164
+1393-IMKZG,Female,1,95.85,95.85,Month-to-month,Electronic check,High-Spend Mid-term,0.7132252897895621,3064.668442622951
+6986-IXNDM,Male,14,92.9,1337.45,Month-to-month,Electronic check,High-Spend Mid-term,0.7091478366844406,2970.3463570127506
+7392-YYPYJ,Male,22,100.65,2415.95,Month-to-month,Electronic check,High-Spend Mid-term,0.7078648000160296,3218.141666666667
+5168-MSWXT,Male,8,94.75,759.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7068657254764289,3029.497495446266
+3292-PBZEJ,Male,11,111.4,1183.05,Month-to-month,Electronic check,High-Spend Mid-term,0.7058079542609288,3561.8577413479056
+2018-QKYGT,Male,1,81.05,81.05,Month-to-month,Electronic check,High-Spend Mid-term,0.7055843067522267,2591.459335154827
+5429-LWCMV,Female,12,89.15,1057.55,Month-to-month,Electronic check,High-Spend Mid-term,0.7044695729094979,2850.4454007285976
+4853-OITSN,Male,5,89.15,413.25,Month-to-month,Electronic check,High-Spend Mid-term,0.7043045227947666,2850.4454007285976
+4298-OYIFC,Male,15,103.45,1539.8,Month-to-month,Electronic check,High-Spend Mid-term,0.7034803013967456,3307.667714025501
+6583-KQJLK,Female,15,94.65,1285.05,Month-to-month,Electronic check,High-Spend Mid-term,0.7026488872587914,3026.300136612022
+2657-VPXTA,Female,10,88.85,929.45,Month-to-month,Electronic check,High-Spend Mid-term,0.7018940162884689,2840.853324225865
+7145-FEJWU,Female,12,105.3,1275.65,Month-to-month,Electronic check,High-Spend Mid-term,0.7010070803752507,3366.8188524590164
+6507-ZJSUR,Male,23,90.45,2117.25,Month-to-month,Electronic check,High-Spend Mid-term,0.6958464369673589,2892.011065573771
+6215-NQCPY,Male,15,99.7,1566.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6933906226813079,3187.766757741348
+4445-ZJNMU,Male,9,99.3,918.75,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6930289711529113,3174.9773224043715
+6198-RTPMF,Female,17,92.6,1579.7,Month-to-month,Electronic check,High-Spend Mid-term,0.6928983365028434,2960.754280510018
+4132-KALRO,Female,4,100.85,399.25,Month-to-month,Mailed check,High-Spend Mid-term,0.6911117034155255,3224.5363843351547
+8800-JOOCF,Female,12,84.05,966.55,Month-to-month,Electronic check,High-Spend Mid-term,0.6909080869900808,2687.3801001821494
+4813-HQMGZ,Female,8,90.25,743.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6899778271056894,2885.6163479052825
+3191-CSNMG,Female,3,80.7,239.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6889067540512192,2580.268579234973
+4884-ZTHVF,Female,8,87.1,713.6,Month-to-month,Electronic check,High-Spend Mid-term,0.6887611933393301,2784.8995446265935
+7994-UYIVZ,Male,8,85.65,659.45,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6867208914821893,2738.5378415300547
+3629-ZNKXA,Male,17,101.8,1752.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6862106487567349,3254.9112932604735
+4633-MKHYU,Female,9,88.4,788.6,Month-to-month,Mailed check,High-Spend Mid-term,0.6854467659065309,2826.465209471767
+4123-DVHPH,Male,9,88.05,801.3,Month-to-month,Electronic check,High-Spend Mid-term,0.6847750007797313,2815.2744535519128
+2754-SDJRD,Female,8,100.15,908.55,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6842926023368501,3202.1548724954464
+0168-XZKBB,Female,19,86.85,1564.4,Month-to-month,Electronic check,High-Spend Mid-term,0.6842646150122667,2776.9061475409835
+9279-CJEOJ,Female,21,95.4,2025.1,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6835987006296528,3050.2803278688525
+8313-NDOIA,Female,24,104.15,2494.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6832947833315374,3330.04922586521
+5628-FCGYG,Male,21,84.1,1737.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6830562139965314,2688.978779599271
+9314-IJWSQ,Female,14,84.8,1203.9,Month-to-month,Electronic check,High-Spend Mid-term,0.6817352663249115,2711.36029143898
+6851-WEFYX,Male,35,100.8,3437.5,Month-to-month,Electronic check,Premium Loyalists,0.6810001825130395,7257.599999999999
+1251-STYSZ,Female,4,80.25,303.7,Month-to-month,Electronic check,High-Spend Mid-term,0.6804212054501343,2565.8804644808743
+2107-FBPTK,Female,30,104.1,3121.1,Month-to-month,Electronic check,High-Spend Mid-term,0.6802758392987204,3328.450546448087
+6786-OBWQR,Female,5,80.85,356.1,Month-to-month,Electronic check,High-Spend Mid-term,0.6720321540074279,2585.0646174863386
+0722-SVSFK,Female,7,100.4,715.0,Month-to-month,Electronic check,High-Spend Mid-term,0.6717048103525083,3210.148269581057
+0480-BIXDE,Female,19,96.8,1743.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6702524673992368,3095.0433515482696
+1508-DFXCU,Male,12,81.45,912.0,Month-to-month,Electronic check,High-Spend Mid-term,0.6688104425186762,2604.2487704918035
+2984-AFWNC,Female,3,95.4,293.15,Month-to-month,Electronic check,High-Spend Mid-term,0.6660571803529713,3050.2803278688525
+2809-ZMYOQ,Female,32,101.35,3334.9,Month-to-month,Electronic check,High-Spend Mid-term,0.6658845382738305,3240.523178506375
+9121-PHQSR,Male,16,85.05,1391.15,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6624836082320892,2719.3536885245903
+0420-HLGXF,Female,39,99.75,4036.0,Month-to-month,Electronic check,Premium Loyalists,0.6621653726001565,7182.0
+0928-XUTSN,Female,13,80.5,1011.8,Month-to-month,Electronic check,High-Spend Mid-term,0.662131362459635,2573.8738615664847
+3001-UNBTL,Male,29,103.95,2964.8,Month-to-month,Electronic check,High-Spend Mid-term,0.6611128859636669,3323.6545081967215
+5117-IFGPS,Male,29,84.3,2357.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6605413545895251,2695.3734972677594
+3427-GGZZI,Female,19,89.1,1620.8,Month-to-month,Electronic check,High-Spend Mid-term,0.6599800882584376,2848.8467213114754
+9696-RMYBA,Male,5,80.1,398.55,Month-to-month,Mailed check,High-Spend Mid-term,0.6588346061698781,2561.084426229508
+4566-NECEV,Male,5,96.55,500.1,Month-to-month,Electronic check,High-Spend Mid-term,0.6585667260711168,3087.0499544626596
+6407-UTSLV,Female,2,83.8,163.7,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6580267478519642,2679.3867030965393
+2665-NPTGL,Female,26,98.1,2510.7,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6573551631080593,3136.6090163934427
+6435-SRWBJ,Female,5,82.75,417.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6558196654172664,2645.814435336976
+6116-RFVHN,Female,34,100.45,3414.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6556305236814675,3211.7469489981786
+5937-EORGB,Male,15,96.5,1392.25,Month-to-month,Electronic check,High-Spend Mid-term,0.6553355306247436,3085.4512750455374
+3904-UKFRE,Male,4,80.1,336.15,Month-to-month,Electronic check,High-Spend Mid-term,0.6550138542970132,2561.084426229508
+9208-OLGAQ,Female,18,84.95,1443.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6532588900665675,2716.1563296903464
+2439-LYPMQ,Male,38,102.6,4009.2,Month-to-month,Electronic check,Premium Loyalists,0.6508742460543077,7387.2
+2081-VEYEH,Male,3,107.95,318.6,Month-to-month,Electronic check,High-Spend Mid-term,0.6503231583090036,3451.548861566485
+0396-YCHWO,Male,36,95.4,3474.2,Month-to-month,Electronic check,Premium Loyalists,0.650180917263444,6868.8
+0793-TWELN,Female,4,80.15,319.85,Month-to-month,Electronic check,High-Spend Mid-term,0.6491890479025996,2562.6831056466303
+4559-UWIHT,Male,14,82.65,1185.0,Month-to-month,Electronic check,High-Spend Mid-term,0.6464767198223422,2642.6170765027323
+5760-IFJOZ,Male,3,107.95,313.6,Month-to-month,Mailed check,High-Spend Mid-term,0.6457722357681067,3451.548861566485
+9547-ITEFG,Male,9,102.6,897.75,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6451397018525467,3280.490163934426
+4612-SSVHJ,Female,20,81.45,1671.6,Month-to-month,Electronic check,High-Spend Mid-term,0.6447354895813064,2604.2487704918035
+5216-WASFJ,Female,31,84.85,2633.4,Month-to-month,Electronic check,High-Spend Mid-term,0.6446146282687972,2712.958970856102
+5701-YVSVF,Female,11,82.9,880.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6425188992590797,2650.6104735883428
+8266-VBFQL,Male,4,90.4,356.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6423164930281606,2890.4123861566486
+1666-JXLKU,Female,37,100.05,3810.55,Month-to-month,Electronic check,Premium Loyalists,0.6389692586478197,7203.599999999999
+6918-UMQCG,Female,5,80.2,384.25,Month-to-month,Electronic check,High-Spend Mid-term,0.6388068115561097,2564.2817850637525
+8714-CTZJW,Female,4,82.85,319.6,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6381803741424937,2649.01179417122
+2038-OEQZH,Male,4,86.05,308.1,Month-to-month,Electronic check,High-Spend Mid-term,0.6377789908258418,2751.327276867031
+7517-LDMPS,Female,12,84.6,1017.35,Month-to-month,Electronic check,High-Spend Mid-term,0.6375805620568917,2704.9655737704916
+1379-FRVEB,Male,15,91.0,1430.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6370742303582558,2909.596539162113
+0432-CAJZV,Male,3,90.7,237.65,Month-to-month,Mailed check,High-Spend Mid-term,0.6368380634292694,2900.004462659381
+3951-NJCVI,Female,42,95.05,3944.5,Month-to-month,Electronic check,Premium Loyalists,0.6353627169875706,6843.599999999999
+2674-MIAHT,Female,4,80.3,324.2,Month-to-month,Mailed check,High-Spend Mid-term,0.6348823848921108,2567.4791438979964
+1028-FFNJK,Male,30,101.5,2917.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6331629030197425,3245.3192167577413
+8709-KRDVL,Female,33,100.0,3320.6,Month-to-month,Electronic check,High-Spend Mid-term,0.6286737333278689,3197.3588342440803
+1766-GKNMI,Male,29,84.9,2516.2,Month-to-month,Electronic check,High-Spend Mid-term,0.6282266825075895,2714.557650273224
+7315-WYOAW,Male,13,100.75,1313.25,Month-to-month,Electronic check,High-Spend Mid-term,0.6270276361644815,3221.339025500911
+4521-YEEHE,Female,18,88.85,1594.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6261809520545868,2840.853324225865
+8035-PWSEV,Female,6,89.25,487.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6261770464594612,2853.6427595628415
+9741-YLNTD,Male,6,87.95,522.35,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6258146438179133,2812.077094717669
+9054-FOWNV,Male,22,88.75,1885.15,Month-to-month,Electronic check,High-Spend Mid-term,0.625363058891889,2837.655965391621
+1104-TNLZA,Male,28,105.8,2998.0,Month-to-month,Electronic check,High-Spend Mid-term,0.6228355167385755,3382.805646630237
+0225-ZORZP,Male,3,84.3,235.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6220946262461753,2695.3734972677594
+1751-NCDLI,Male,46,98.85,4564.9,Month-to-month,Electronic check,Premium Loyalists,0.6218774176450254,7117.2
+6137-NICCO,Female,6,94.05,518.75,Month-to-month,Mailed check,High-Spend Mid-term,0.6217934567497467,3007.115983606557
+1302-UHBDD,Male,20,89.95,1648.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6207059583540031,2876.0242714025503
+8734-DKSTZ,Female,10,85.95,858.6,Month-to-month,Electronic check,High-Spend Mid-term,0.6205796489597097,2748.129918032787
+5339-PXDVH,Male,4,90.65,367.95,Month-to-month,Electronic check,High-Spend Mid-term,0.6197560875637123,2898.405783242259
+1641-RQDAY,Female,32,100.4,3217.65,Month-to-month,Electronic check,High-Spend Mid-term,0.6195584583372874,3210.148269581057
+6030-REHUX,Female,28,110.85,3204.4,Month-to-month,Electronic check,High-Spend Mid-term,0.6189470149741192,3544.272267759563
+9050-IKDZA,Female,2,81.5,162.55,Month-to-month,Mailed check,High-Spend Mid-term,0.6183922912144415,2605.8474499089252
+6833-JMZYP,Female,15,94.0,1505.45,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.6177089015958998,3005.5173041894354
+5934-RMPOV,Female,22,84.75,1816.75,Month-to-month,Electronic check,High-Spend Mid-term,0.6172944962094212,2709.761612021858
+0027-KWYKW,Female,23,83.75,1849.95,Month-to-month,Electronic check,High-Spend Mid-term,0.6164286698167271,2677.788023679417
+4299-SIMNS,Male,9,81.15,784.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6152464244738368,2594.6566939890713
+1754-GKYPY,Male,22,89.75,1938.9,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6148369150652333,2869.629553734062
+6496-JDSSB,Female,8,80.0,624.6,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6139308819463837,2557.8870673952642
+6267-DCFFZ,Female,30,90.05,2627.2,Month-to-month,Electronic check,High-Spend Mid-term,0.6137358682041529,2879.221630236794
+2504-DSHIH,Male,23,86.8,1975.85,Month-to-month,Electronic check,High-Spend Mid-term,0.6135108444019864,2775.3074681238613
+2135-DQWAQ,Female,5,85.3,420.45,Month-to-month,Mailed check,High-Spend Mid-term,0.6131167844628453,2727.3470856102003
+7714-YXSMB,Female,26,100.5,2599.95,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.612737892267547,3213.345628415301
+5692-ICXLW,Male,31,90.7,2845.15,Month-to-month,Electronic check,High-Spend Mid-term,0.6108233568343957,2900.004462659381
+0674-DGMAQ,Male,32,93.5,2970.8,Month-to-month,Electronic check,High-Spend Mid-term,0.6106966955366768,2989.530510018215
+3597-MVHJT,Female,27,95.6,2595.25,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6098803612619587,3056.6750455373403
+3797-FKOGQ,Male,11,86.2,893.2,Month-to-month,Electronic check,High-Spend Mid-term,0.6096539092585016,2756.1233151183974
+0258-NOKBL,Male,3,90.4,268.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6088593880680537,2890.4123861566486
+7928-VJYAB,Male,11,90.6,1020.2,Month-to-month,Electronic check,High-Spend Mid-term,0.6087496012633644,2896.8071038251364
+6242-MBHPK,Female,23,95.1,2326.05,Month-to-month,Electronic check,High-Spend Mid-term,0.6070635649310635,3040.6882513661203
+3211-AAPKX,Male,20,98.55,2031.95,Month-to-month,Mailed check,High-Spend Mid-term,0.606963088878774,3150.997131147541
+2080-CAZNM,Female,41,104.4,4133.95,Month-to-month,Electronic check,Premium Loyalists,0.6042694381275052,7516.8
+5091-HFAZW,Female,2,91.15,168.5,Month-to-month,Electronic check,High-Spend Mid-term,0.6035903208007914,2914.392577413479
+5599-HVLTW,Female,14,80.35,1058.1,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6035834657484671,2569.077823315118
+4686-UXDML,Female,21,99.85,1992.55,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.603461749234766,3192.5627959927137
+8132-YPVBX,Female,6,85.95,514.6,Month-to-month,Mailed check,High-Spend Mid-term,0.6030688427080545,2748.129918032787
+0447-RXSGD,Male,24,99.65,2404.85,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.6028558256337986,3186.168078324226
+7278-CKDNC,Male,24,80.5,2088.45,Month-to-month,Electronic check,High-Spend Mid-term,0.6022696254094732,2573.8738615664847
+3365-SAIGS,Female,17,83.55,1329.15,Month-to-month,Electronic check,High-Spend Mid-term,0.5996159647612598,2671.393306010929
+5989-PGKJB,Female,16,86.25,1340.1,Month-to-month,Electronic check,High-Spend Mid-term,0.5994531240809713,2757.721994535519
+9133-AYJZG,Female,23,98.7,2249.1,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.598706245731373,3155.793169398907
+5947-SGKCL,Female,15,105.35,1559.25,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5985862719658153,3368.417531876138
+3588-WSTTJ,Female,35,99.05,3554.6,Month-to-month,Electronic check,Premium Loyalists,0.5974733529683853,7131.599999999999
+4583-PARNH,Male,16,91.55,1540.05,Month-to-month,Electronic check,High-Spend Mid-term,0.596372137319808,2927.182012750455
+4998-IKFSE,Female,30,100.45,3096.9,Month-to-month,Electronic check,High-Spend Mid-term,0.5948334207646132,3211.7469489981786
+0921-OHLVP,Male,22,83.05,1799.3,Month-to-month,Electronic check,High-Spend Mid-term,0.594290277839389,2655.4065118397084
+2959-FENLU,Female,9,85.3,781.4,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5916932971863422,2727.3470856102003
+0315-LVCRK,Male,11,84.8,888.75,Month-to-month,Electronic check,High-Spend Mid-term,0.5911470404919242,2711.36029143898
+4647-MUZON,Female,18,95.95,1745.5,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5898480168752539,3067.865801457195
+6088-BXMRG,Female,32,98.85,3089.6,Month-to-month,Electronic check,High-Spend Mid-term,0.5850124240168252,3160.5892076502732
+3644-QXEHN,Male,13,97.0,1334.45,Month-to-month,Electronic check,High-Spend Mid-term,0.5849178873919186,3101.438069216758
+6923-JHPMP,Female,2,80.45,137.1,Month-to-month,Electronic check,High-Spend Mid-term,0.5846103837883763,2572.2751821493625
+3771-PZOBW,Male,20,90.7,1781.35,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5844336061943182,2900.004462659381
+0620-DLSLK,Female,13,81.9,1028.9,Month-to-month,Mailed check,High-Spend Mid-term,0.5842262589179391,2618.636885245902
+8818-DOPVL,Female,46,104.45,4863.85,Month-to-month,Electronic check,Premium Loyalists,0.5831485019594821,7520.400000000001
+9167-APMXZ,Female,22,84.15,1821.95,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.581972758519065,2690.5774590163937
+5666-CYCYZ,Female,24,89.55,2259.35,Month-to-month,Electronic check,High-Spend Mid-term,0.5818411611245522,2863.2348360655737
+5144-TVGLP,Male,38,94.75,3653.0,Month-to-month,Electronic check,Premium Loyalists,0.5813490730371832,6822.0
+9129-UXERG,Female,18,103.6,1806.35,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.580607506365695,3312.463752276867
+4716-HHKQH,Male,20,107.05,2172.05,Month-to-month,Electronic check,High-Spend Mid-term,0.5800020049425205,3422.772632058288
+0848-ZGQIJ,Female,16,94.65,1461.15,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5792834126112769,3026.300136612022
+7379-FNIUJ,Male,2,100.2,198.5,Month-to-month,Electronic check,High-Spend Mid-term,0.578864536446447,3203.7535519125686
+8118-TJAFG,Male,9,101.5,906.85,Month-to-month,Electronic check,High-Spend Mid-term,0.5787145321485856,3245.3192167577413
+7952-OBOYL,Male,3,89.85,244.45,Month-to-month,Mailed check,High-Spend Mid-term,0.5775421352407916,2872.826912568306
+0899-LIIBW,Male,34,100.85,3527.3,Month-to-month,Electronic check,Premium Loyalists,0.5773962765184314,7261.2
+0147-ESWWR,Female,39,101.25,3949.15,Month-to-month,Electronic check,Premium Loyalists,0.5767759797939458,7290.0
+7426-RHZGU,Male,9,95.9,827.45,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5766961931112902,3066.267122040073
+3196-NVXLZ,Female,25,84.6,2088.05,Month-to-month,Mailed check,High-Spend Mid-term,0.5758419951118885,2704.9655737704916
+1932-UEDCX,Male,33,100.6,3270.25,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.575814671707656,3216.5429872495447
+6103-BOCOU,Female,26,80.7,2193.0,Month-to-month,Electronic check,High-Spend Mid-term,0.5751144729295756,2580.268579234973
+7748-UMTRK,Female,30,101.3,2974.5,Month-to-month,Electronic check,High-Spend Mid-term,0.5742100511261907,3238.924499089253
+5899-OUVKV,Male,31,94.5,2979.2,Month-to-month,Electronic check,High-Spend Mid-term,0.5732495520296806,3021.504098360656
+2824-MYYBN,Female,37,95.25,3314.15,Month-to-month,Electronic check,Premium Loyalists,0.5723286272695549,6858.0
+0112-QAWRZ,Male,16,90.8,1442.2,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5721232024915303,2903.2018214936247
+2739-CACDQ,Female,17,82.65,1470.05,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5711274645484715,2642.6170765027323
+7422-WNBTY,Male,33,93.35,3092.0,Month-to-month,Electronic check,High-Spend Mid-term,0.5706119759079864,2984.734471766849
+5482-VXSXJ,Male,22,93.2,2157.3,Month-to-month,Mailed check,High-Spend Mid-term,0.5696176232921426,2979.9384335154828
+0434-CSFON,Female,47,100.5,4707.1,Month-to-month,Electronic check,Premium Loyalists,0.5694605211184628,7236.0
+5022-KVDQT,Male,27,81.3,2272.8,Month-to-month,Electronic check,High-Spend Mid-term,0.5693880046162061,2599.452732240437
+1212-GLHMD,Male,3,86.05,244.85,Month-to-month,Mailed check,High-Spend Mid-term,0.5693103168406645,2751.327276867031
+0093-EXYQL,Female,40,91.55,3673.6,Month-to-month,Electronic check,Premium Loyalists,0.5645905253993467,6591.599999999999
+3003-CMDUU,Female,25,95.15,2395.7,Month-to-month,Electronic check,High-Spend Mid-term,0.5632020392124685,3042.2869307832425
+2603-HVKCG,Male,31,101.4,3143.65,Month-to-month,Electronic check,High-Spend Mid-term,0.5629598300122844,3242.1218579234974
+5183-SNMJQ,Male,10,95.1,865.1,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.562859956436307,3040.6882513661203
+4183-MYFRB,Female,21,90.05,1862.9,Month-to-month,Electronic check,High-Spend Mid-term,0.5625593838884949,2879.221630236794
+6645-MXQJT,Male,2,97.1,184.15,Month-to-month,Electronic check,High-Spend Mid-term,0.5623799948378878,3104.635428051002
+5857-TYBCJ,Male,44,89.2,4040.2,Month-to-month,Electronic check,Premium Loyalists,0.5623301541283023,6422.400000000001
+3384-CTMSF,Male,47,104.1,5135.15,Month-to-month,Electronic check,Premium Loyalists,0.5617870110411635,7495.2
+5119-KEPFY,Male,36,95.0,3440.25,Month-to-month,Bank transfer (automatic),Premium Loyalists,0.5587975120129466,6840.0
+4137-BTIKL,Male,2,90.75,174.75,Month-to-month,Mailed check,High-Spend Mid-term,0.558433843467238,2901.603142076503
+6719-OXYBR,Male,15,85.3,1219.85,Month-to-month,Electronic check,High-Spend Mid-term,0.5577144323023209,2727.3470856102003
+6559-PDZLR,Male,26,98.65,2537.0,Month-to-month,Electronic check,High-Spend Mid-term,0.5561416452045953,3154.1944899817854
+5019-GQVCR,Male,43,84.85,3645.6,Month-to-month,Electronic check,Premium Loyalists,0.5549105769217304,6109.2
+9058-MJLZC,Female,24,94.6,2283.15,Month-to-month,Electronic check,High-Spend Mid-term,0.5545821485585364,3024.7014571949
+0581-MDMPW,Female,24,88.95,2072.75,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5544924179357009,2844.0506830601093
+1580-BMCMR,Male,19,87.3,1637.3,Month-to-month,Electronic check,High-Spend Mid-term,0.5539312417058291,2791.294262295082
+2832-KJCRD,Female,38,103.65,3988.5,Month-to-month,Electronic check,Premium Loyalists,0.5532750725094371,7462.8
+1307-ATKGB,Male,24,89.55,2187.15,Month-to-month,Electronic check,High-Spend Mid-term,0.5509654467178602,2863.2348360655737
+9093-FPDLG,Female,11,94.2,999.9,Month-to-month,Electronic check,High-Spend Mid-term,0.5505774689358446,3011.9120218579237
+9779-DPNEJ,Female,22,80.15,1790.65,Month-to-month,Electronic check,High-Spend Mid-term,0.5493150405816307,2562.6831056466303
+3916-NRPAP,Male,3,85.7,256.75,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5492206103070854,2740.136520947177
+3956-MGXOG,Female,28,80.6,2244.95,Month-to-month,Electronic check,High-Spend Mid-term,0.5480486606974596,2577.0712204007286
+3312-UUMZW,Male,32,98.85,3145.9,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5464780609828302,3160.5892076502732
+2252-ISRNH,Male,9,90.35,767.9,One year,Electronic check,High-Spend Mid-term,0.5458231318257276,2888.8137067395264
+4536-PLEQY,Male,12,85.05,999.8,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5444319339613595,2719.3536885245903
+9529-OFXHY,Male,15,87.75,1242.2,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5437709438277644,2805.6823770491806
+1384-RCUXW,Male,16,80.55,1248.9,Month-to-month,Mailed check,High-Spend Mid-term,0.5430625100842716,2575.4725409836065
+2697-NQBPF,Male,34,105.35,3540.65,Month-to-month,Electronic check,Premium Loyalists,0.5412315682001614,7585.2
+7901-TBKJX,Male,56,101.05,5594.0,Month-to-month,Electronic check,Premium Loyalists,0.540635601225501,7275.599999999999
+7586-ZATGZ,Male,40,84.9,3369.05,Month-to-month,Electronic check,Premium Loyalists,0.5405129834158368,6112.8
+6818-DJXAA,Female,10,91.1,964.35,Month-to-month,Electronic check,High-Spend Mid-term,0.5404590494221491,2912.793897996357
+5439-WIKXB,Male,41,94.55,3851.45,Month-to-month,Electronic check,Premium Loyalists,0.5379763515202441,6807.599999999999
+6212-ATMLK,Female,50,95.7,4729.75,Month-to-month,Electronic check,Premium Loyalists,0.537731206856934,6890.400000000001
+8490-BXHEO,Male,18,80.55,1411.65,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5372243392758028,2575.4725409836065
+2916-BQZLN,Male,19,84.75,1651.95,Month-to-month,Electronic check,High-Spend Mid-term,0.5367545438910254,2709.761612021858
+0114-PEGZZ,Female,33,107.55,3645.5,Month-to-month,Electronic check,Premium Loyalists,0.5343899796554841,7743.599999999999
+7508-SMHXL,Female,15,89.0,1288.3,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5334089867347803,2845.6493624772315
+0771-WLCLA,Female,16,112.95,1882.55,Month-to-month,Electronic check,High-Spend Mid-term,0.532806414622774,3611.416803278689
+8189-XRIKE,Female,32,90.95,2897.95,Month-to-month,Electronic check,High-Spend Mid-term,0.5322749973347439,2907.9978597449913
+0082-OQIQY,Male,29,94.2,2607.6,Month-to-month,Electronic check,High-Spend Mid-term,0.5300796037022786,3011.9120218579237
+3853-LYGAM,Male,17,95.65,1640.0,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.529229427128111,3058.273724954463
+5950-AAAGJ,Male,18,84.3,1537.9,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5289801692309152,2695.3734972677594
+9971-ZWPBF,Male,34,108.9,3625.2,Month-to-month,Electronic check,Premium Loyalists,0.5284057766907683,7840.8
+5226-NOZFC,Male,26,85.75,2146.5,Month-to-month,Electronic check,High-Spend Mid-term,0.5279498774011424,2741.7352003642986
+1608-GMEWB,Male,45,93.9,4200.25,Month-to-month,Bank transfer (automatic),Premium Loyalists,0.525588133363381,6760.8
+4690-PKDQG,Female,42,95.55,3930.6,Month-to-month,Electronic check,Premium Loyalists,0.5253086759222466,6879.599999999999
+8903-WMRNW,Female,15,101.75,1669.4,Month-to-month,Electronic check,High-Spend Mid-term,0.524797393205042,3253.3126138433518
+5630-IXDXV,Female,47,106.35,4849.1,Month-to-month,Electronic check,Premium Loyalists,0.52448253009642,7657.2
+2800-QQUSO,Male,42,100.3,4222.95,Month-to-month,Electronic check,Premium Loyalists,0.5236564902449263,7221.599999999999
+0139-IVFJG,Female,2,90.35,190.5,Month-to-month,Electronic check,High-Spend Mid-term,0.5225575740996468,2888.8137067395264
+8800-ZKRFW,Female,30,107.5,3242.5,Month-to-month,Electronic check,High-Spend Mid-term,0.5224634948614544,3437.160746812386
+5453-AXEPF,Male,17,80.5,1336.9,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5218773579754786,2573.8738615664847
+0682-USIXD,Female,21,86.05,1818.9,Month-to-month,Electronic check,High-Spend Mid-term,0.5214103115411916,2751.327276867031
+9274-UARKJ,Female,15,83.2,1130.0,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5207076906631705,2660.202550091075
+3914-FDRHP,Male,9,86.25,770.5,Month-to-month,Electronic check,High-Spend Mid-term,0.5202570695870404,2757.721994535519
+4128-ETESU,Female,47,99.7,4747.2,Month-to-month,Electronic check,Premium Loyalists,0.5200208272291517,7178.400000000001
+7892-QVYKW,Female,23,85.6,1868.4,Month-to-month,Electronic check,High-Spend Mid-term,0.5178009831654498,2736.9391621129325
+2692-BUCFV,Male,29,101.45,2948.6,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5177625830308477,3243.7205373406196
+3352-ALMCK,Male,40,102.65,4108.15,Month-to-month,Mailed check,Premium Loyalists,0.5172689618774134,7390.8
+9885-AIBVB,Male,29,85.8,2440.25,Month-to-month,Electronic check,High-Spend Mid-term,0.5169765944109636,2743.333879781421
+2823-LKABH,Female,18,95.05,1679.4,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5165912699004381,3039.089571948998
+2018-PZKMU,Male,9,103.1,970.45,Month-to-month,Electronic check,High-Spend Mid-term,0.5164305946268539,3296.4769581056466
+6551-GNYDG,Female,14,80.9,1152.8,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5146691015576265,2586.6632969034613
+8012-SOUDQ,Female,43,90.25,3838.75,Month-to-month,Electronic check,Premium Loyalists,0.5144859079724726,6498.0
+2507-QZPQS,Male,15,95.7,1451.1,Month-to-month,Electronic check,High-Spend Mid-term,0.5128485958691245,3059.8724043715847
+8059-UDZFY,Female,33,105.35,3465.05,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5124137050121892,3368.417531876138
+4062-HBMOS,Male,52,103.05,5364.8,Month-to-month,Electronic check,Premium Loyalists,0.5122884876003939,7419.599999999999
+4741-WWJQZ,Female,2,80.15,194.55,Month-to-month,Electronic check,High-Spend Mid-term,0.5117637967130071,2562.6831056466303
+1194-HVAIF,Female,27,95.0,2462.55,Month-to-month,Credit card (automatic),High-Spend Mid-term,0.5117588131729769,3037.4908925318764
+9643-AVVWI,Female,3,80.0,241.3,Month-to-month,Electronic check,High-Spend Mid-term,0.5088173151527006,2557.8870673952642
+2675-DHUTR,Male,58,98.9,5780.7,Month-to-month,Electronic check,Premium Loyalists,0.5075906946939951,7120.8
+5650-YLIBA,Male,31,81.15,2640.55,Month-to-month,Electronic check,High-Spend Mid-term,0.5069194066174183,2594.6566939890713
+5626-MGTUK,Female,20,89.1,1879.25,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5049859105845689,2848.8467213114754
+9053-EJUNL,Male,41,89.2,3645.75,Month-to-month,Electronic check,Premium Loyalists,0.5027798699069997,6422.400000000001
+2786-GCDPI,Female,50,104.95,5222.35,Month-to-month,Electronic check,Premium Loyalists,0.5019935159250308,7556.400000000001
+9944-AEXBM,Male,32,85.65,2664.3,Month-to-month,Bank transfer (automatic),High-Spend Mid-term,0.5019606618469389,2738.5378415300547
+9904-EHEVJ,Female,32,91.35,2896.55,Month-to-month,Mailed check,High-Spend Mid-term,0.5003273694278012,2920.787295081967

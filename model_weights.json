@@ -1,0 +1,66 @@
+{
+    "intercept": -0.9035608159271143,
+    "coefficients": {
+        "gender": 0.020961155035028548,
+        "SeniorCitizen": 0.14590671441795214,
+        "Partner": 0.01940559249454801,
+        "Dependents": -0.2233464514617188,
+        "tenure": -1.2437827393478629,
+        "PhoneService": -0.17301189995223737,
+        "PaperlessBilling": 0.3704983798889645,
+        "MonthlyCharges": -0.5995608341247677,
+        "TotalCharges": 0.5200753657504023,
+        "MultipleLines_No": -0.2790788883845125,
+        "MultipleLines_No phone service": -0.28381615351118067,
+        "MultipleLines_Yes": 0.10606698843227583,
+        "InternetService_DSL": -0.701491941770121,
+        "InternetService_Fiber optic": 0.594133120538684,
+        "InternetService_No": -0.3494692322319681,
+        "OnlineSecurity_No": 0.10971259128435784,
+        "OnlineSecurity_No internet service": -0.3494692322319681,
+        "OnlineSecurity_Yes": -0.2170714125157837,
+        "OnlineBackup_No": -0.01455328836032426,
+        "OnlineBackup_No internet service": -0.3494692322319681,
+        "OnlineBackup_Yes": -0.0928055328711289,
+        "DeviceProtection_No": -0.08258575840364421,
+        "DeviceProtection_No internet service": -0.3494692322319681,
+        "DeviceProtection_Yes": -0.02477306282780239,
+        "TechSupport_No": 0.08398891856475257,
+        "TechSupport_No internet service": -0.3494692322319681,
+        "TechSupport_Yes": -0.19134773979617778,
+        "StreamingTV_No": -0.26392964599234614,
+        "StreamingTV_No internet service": -0.3494692322319681,
+        "StreamingTV_Yes": 0.1565708247608992,
+        "StreamingMovies_No": -0.26388555513098694,
+        "StreamingMovies_No internet service": -0.3494692322319681,
+        "StreamingMovies_Yes": 0.1565267338995421,
+        "Contract_Month-to-month": 0.5292938523393542,
+        "Contract_One year": -0.17065820011915772,
+        "Contract_Two year": -0.8154637056836155,
+        "PaymentMethod_Bank transfer (automatic)": -0.22130707741447908,
+        "PaymentMethod_Credit card (automatic)": -0.2516344872010202,
+        "PaymentMethod_Electronic check": 0.16245494045981457,
+        "PaymentMethod_Mailed check": -0.1463414293077404
+    },
+    "scaler": {
+        "tenure": {
+            "mean": 32.48509052183174,
+            "scale": 24.56656301538815
+        },
+        "MonthlyCharges": {
+            "mean": 64.92996095136671,
+            "scale": 30.135430576006627
+        },
+        "TotalCharges": {
+            "mean": 2299.33468228612,
+            "scale": 2279.001996496138
+        }
+    },
+    "metrics": {
+        "Accuracy": 0.8055358410220014,
+        "Precision": 0.6572327044025157,
+        "Recall": 0.5588235294117647,
+        "F1_Score": 0.6040462427745664,
+        "ROC_AUC": 0.8419695678007698
+    }
+}

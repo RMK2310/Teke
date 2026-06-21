@@ -1,0 +1,531 @@
+{
+    "overall_stats": {
+        "total_customers": 7043,
+        "churned_count": 1869,
+        "retained_count": 5174,
+        "overall_churn_rate": 26.536987079369588,
+        "avg_tenure": 32.37114865824223,
+        "avg_monthly_charges": 64.76169246059918,
+        "total_revenue": 16056168.7
+    },
+    "demographics_churn": {
+        "gender": {
+            "Female": {
+                "Churn_Rate": 26.920871559633024,
+                "Count": 3488
+            },
+            "Male": {
+                "Churn_Rate": 26.160337552742618,
+                "Count": 3555
+            }
+        },
+        "SeniorCitizen": {
+            "No": {
+                "Churn_Rate": 23.606168446026096,
+                "Count": 5901
+            },
+            "Yes": {
+                "Churn_Rate": 41.68126094570928,
+                "Count": 1142
+            }
+        },
+        "Partner": {
+            "Yes": {
+                "Churn_Rate": 19.66490299823633,
+                "Count": 3402
+            },
+            "No": {
+                "Churn_Rate": 32.95797857731392,
+                "Count": 3641
+            }
+        },
+        "Dependents": {
+            "No": {
+                "Churn_Rate": 31.279140482465028,
+                "Count": 4933
+            },
+            "Yes": {
+                "Churn_Rate": 15.450236966824646,
+                "Count": 2110
+            }
+        }
+    },
+    "contract_churn": {
+        "Month-to-month": {
+            "Churn_Rate": 42.70967741935484,
+            "Count": 3875
+        },
+        "One year": {
+            "Churn_Rate": 11.269517990495586,
+            "Count": 1473
+        },
+        "Two year": {
+            "Churn_Rate": 2.831858407079646,
+            "Count": 1695
+        }
+    },
+    "payment_churn": {
+        "Electronic check": {
+            "Churn_Rate": 45.28541226215645,
+            "Count": 2365
+        },
+        "Mailed check": {
+            "Churn_Rate": 19.106699751861044,
+            "Count": 1612
+        },
+        "Bank transfer (automatic)": {
+            "Churn_Rate": 16.709844559585495,
+            "Count": 1544
+        },
+        "Credit card (automatic)": {
+            "Churn_Rate": 15.243101182654403,
+            "Count": 1522
+        }
+    },
+    "kmeans_segments": [
+        {
+            "cluster_id": 2,
+            "name": "High-Spend Mid-term",
+            "size": 2276,
+            "avg_tenure": 15.424868189806679,
+            "avg_monthly_charges": 80.77965729349737,
+            "avg_total_charges": 1251.1652240773285,
+            "churn_rate": 48.242530755711776,
+            "expected_lifetime": 31.973588342440802,
+            "avg_ltv": 2582.8155087457308
+        },
+        {
+            "cluster_id": 0,
+            "name": "Low-Spend Newcomers",
+            "size": 1703,
+            "avg_tenure": 10.21491485613623,
+            "avg_monthly_charges": 31.77566059894304,
+            "avg_total_charges": 302.15237815619497,
+            "churn_rate": 24.662360540223137,
+            "expected_lifetime": 41.41904761904762,
+            "avg_ltv": 1316.117599474317
+        },
+        {
+            "cluster_id": 1,
+            "name": "Premium Loyalists",
+            "size": 1904,
+            "avg_tenure": 59.53098739495798,
+            "avg_monthly_charges": 93.30622373949579,
+            "avg_total_charges": 5548.653886554622,
+            "churn_rate": 15.388655462184875,
+            "expected_lifetime": 72.0,
+            "avg_ltv": 6718.048109243698
+        },
+        {
+            "cluster_id": 3,
+            "name": "Budget Veterans",
+            "size": 1160,
+            "avg_tenure": 53.56896551724138,
+            "avg_monthly_charges": 34.9078448275862,
+            "avg_total_charges": 1835.615646551724,
+            "churn_rate": 5.0,
+            "expected_lifetime": 72.0,
+            "avg_ltv": 2513.364827586207
+        }
+    ],
+    "model_weights": {
+        "intercept": -0.9035608159271143,
+        "coefficients": {
+            "gender": 0.020961155035028548,
+            "SeniorCitizen": 0.14590671441795214,
+            "Partner": 0.01940559249454801,
+            "Dependents": -0.2233464514617188,
+            "tenure": -1.2437827393478629,
+            "PhoneService": -0.17301189995223737,
+            "PaperlessBilling": 0.3704983798889645,
+            "MonthlyCharges": -0.5995608341247677,
+            "TotalCharges": 0.5200753657504023,
+            "MultipleLines_No": -0.2790788883845125,
+            "MultipleLines_No phone service": -0.28381615351118067,
+            "MultipleLines_Yes": 0.10606698843227583,
+            "InternetService_DSL": -0.701491941770121,
+            "InternetService_Fiber optic": 0.594133120538684,
+            "InternetService_No": -0.3494692322319681,
+            "OnlineSecurity_No": 0.10971259128435784,
+            "OnlineSecurity_No internet service": -0.3494692322319681,
+            "OnlineSecurity_Yes": -0.2170714125157837,
+            "OnlineBackup_No": -0.01455328836032426,
+            "OnlineBackup_No internet service": -0.3494692322319681,
+            "OnlineBackup_Yes": -0.0928055328711289,
+            "DeviceProtection_No": -0.08258575840364421,
+            "DeviceProtection_No internet service": -0.3494692322319681,
+            "DeviceProtection_Yes": -0.02477306282780239,
+            "TechSupport_No": 0.08398891856475257,
+            "TechSupport_No internet service": -0.3494692322319681,
+            "TechSupport_Yes": -0.19134773979617778,
+            "StreamingTV_No": -0.26392964599234614,
+            "StreamingTV_No internet service": -0.3494692322319681,
+            "StreamingTV_Yes": 0.1565708247608992,
+            "StreamingMovies_No": -0.26388555513098694,
+            "StreamingMovies_No internet service": -0.3494692322319681,
+            "StreamingMovies_Yes": 0.1565267338995421,
+            "Contract_Month-to-month": 0.5292938523393542,
+            "Contract_One year": -0.17065820011915772,
+            "Contract_Two year": -0.8154637056836155,
+            "PaymentMethod_Bank transfer (automatic)": -0.22130707741447908,
+            "PaymentMethod_Credit card (automatic)": -0.2516344872010202,
+            "PaymentMethod_Electronic check": 0.16245494045981457,
+            "PaymentMethod_Mailed check": -0.1463414293077404
+        },
+        "scaler": {
+            "tenure": {
+                "mean": 32.48509052183174,
+                "scale": 24.56656301538815
+            },
+            "MonthlyCharges": {
+                "mean": 64.92996095136671,
+                "scale": 30.135430576006627
+            },
+            "TotalCharges": {
+                "mean": 2299.33468228612,
+                "scale": 2279.001996496138
+            }
+        },
+        "metrics": {
+            "Accuracy": 0.8055358410220014,
+            "Precision": 0.6572327044025157,
+            "Recall": 0.5588235294117647,
+            "F1_Score": 0.6040462427745664,
+            "ROC_AUC": 0.8419695678007698
+        }
+    },
+    "high_value_at_risk_list": [
+        {
+            "customerID": "5150-ITWWB",
+            "gender": "Male",
+            "tenure": 3,
+            "monthly_charges": 94.85,
+            "total_charges": 335.75,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.8470740263613593,
+            "ltv": 3032.69485428051
+        },
+        {
+            "customerID": "2545-EBUPK",
+            "gender": "Female",
+            "tenure": 2,
+            "monthly_charges": 84.05,
+            "total_charges": 186.05,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.8178295967919341,
+            "ltv": 2687.3801001821494
+        },
+        {
+            "customerID": "6630-UJZMY",
+            "gender": "Female",
+            "tenure": 4,
+            "monthly_charges": 83.25,
+            "total_charges": 308.05,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.8120985807725117,
+            "ltv": 2661.8012295081967
+        },
+        {
+            "customerID": "8161-QYMTT",
+            "gender": "Male",
+            "tenure": 7,
+            "monthly_charges": 94.1,
+            "total_charges": 701.3,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.8118005459963783,
+            "ltv": 3008.71466302368
+        },
+        {
+            "customerID": "4912-PIGUY",
+            "gender": "Female",
+            "tenure": 1,
+            "monthly_charges": 84.6,
+            "total_charges": 84.6,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7977721936172236,
+            "ltv": 2704.965573770492
+        },
+        {
+            "customerID": "3489-HHPFY",
+            "gender": "Female",
+            "tenure": 2,
+            "monthly_charges": 84.05,
+            "total_charges": 134.05,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7963169158364456,
+            "ltv": 2687.3801001821494
+        },
+        {
+            "customerID": "6350-XFYGW",
+            "gender": "Male",
+            "tenure": 4,
+            "monthly_charges": 94.75,
+            "total_charges": 422.4,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7950493876042756,
+            "ltv": 3029.497495446266
+        },
+        {
+            "customerID": "3320-VEOYC",
+            "gender": "Male",
+            "tenure": 14,
+            "monthly_charges": 95.6,
+            "total_charges": 1273.3,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7947737247104956,
+            "ltv": 3056.6750455373403
+        },
+        {
+            "customerID": "7668-XCFYV",
+            "gender": "Female",
+            "tenure": 17,
+            "monthly_charges": 92.55,
+            "total_charges": 1614.7,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7923404868103614,
+            "ltv": 2959.155601092896
+        },
+        {
+            "customerID": "7577-SWIFR",
+            "gender": "Male",
+            "tenure": 1,
+            "monthly_charges": 89.25,
+            "total_charges": 89.25,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7920295489875402,
+            "ltv": 2853.642759562841
+        },
+        {
+            "customerID": "0187-QSXOE",
+            "gender": "Male",
+            "tenure": 7,
+            "monthly_charges": 89.0,
+            "total_charges": 605.45,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7894332860401091,
+            "ltv": 2845.6493624772315
+        },
+        {
+            "customerID": "4847-TAJYI",
+            "gender": "Female",
+            "tenure": 6,
+            "monthly_charges": 89.35,
+            "total_charges": 567.8,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7885521004294965,
+            "ltv": 2856.840118397085
+        },
+        {
+            "customerID": "7225-CBZPL",
+            "gender": "Male",
+            "tenure": 17,
+            "monthly_charges": 94.8,
+            "total_charges": 1563.9,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7864561690919118,
+            "ltv": 3031.096174863388
+        },
+        {
+            "customerID": "4927-WWOOZ",
+            "gender": "Male",
+            "tenure": 2,
+            "monthly_charges": 91.45,
+            "total_charges": 171.45,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7864257180455884,
+            "ltv": 2923.9846539162118
+        },
+        {
+            "customerID": "5935-FCCNB",
+            "gender": "Female",
+            "tenure": 17,
+            "monthly_charges": 94.2,
+            "total_charges": 1608.15,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7833613713106163,
+            "ltv": 3011.912021857924
+        },
+        {
+            "customerID": "4115-NZRKS",
+            "gender": "Female",
+            "tenure": 7,
+            "monthly_charges": 89.15,
+            "total_charges": 574.35,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7809249351257147,
+            "ltv": 2850.4454007285976
+        },
+        {
+            "customerID": "8739-XNIKG",
+            "gender": "Female",
+            "tenure": 5,
+            "monthly_charges": 84.0,
+            "total_charges": 424.75,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7789352926629363,
+            "ltv": 2685.781420765027
+        },
+        {
+            "customerID": "6969-MVBAI",
+            "gender": "Female",
+            "tenure": 9,
+            "monthly_charges": 90.1,
+            "total_charges": 816.8,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7736049357023869,
+            "ltv": 2880.820309653916
+        },
+        {
+            "customerID": "3452-GWUIN",
+            "gender": "Female",
+            "tenure": 19,
+            "monthly_charges": 94.95,
+            "total_charges": 1760.25,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7726435731344832,
+            "ltv": 3035.892213114754
+        },
+        {
+            "customerID": "3318-NMQXL",
+            "gender": "Male",
+            "tenure": 3,
+            "monthly_charges": 92.0,
+            "total_charges": 266.8,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7723712341969041,
+            "ltv": 2941.570127504554
+        },
+        {
+            "customerID": "7398-SKNQZ",
+            "gender": "Female",
+            "tenure": 3,
+            "monthly_charges": 94.9,
+            "total_charges": 273.2,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7646968104156185,
+            "ltv": 3034.2935336976325
+        },
+        {
+            "customerID": "0916-QOFDP",
+            "gender": "Female",
+            "tenure": 14,
+            "monthly_charges": 95.8,
+            "total_charges": 1346.3,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7579956606026923,
+            "ltv": 3063.0697632058286
+        },
+        {
+            "customerID": "3096-GKWEB",
+            "gender": "Male",
+            "tenure": 18,
+            "monthly_charges": 94.75,
+            "total_charges": 1691.9,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7571953109147489,
+            "ltv": 3029.497495446266
+        },
+        {
+            "customerID": "2215-ZAFGX",
+            "gender": "Male",
+            "tenure": 9,
+            "monthly_charges": 85.5,
+            "total_charges": 791.7,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7561733516203025,
+            "ltv": 2733.7418032786886
+        },
+        {
+            "customerID": "1941-HOSAM",
+            "gender": "Male",
+            "tenure": 1,
+            "monthly_charges": 90.1,
+            "total_charges": 90.1,
+            "contract": "Month-to-month",
+            "payment_method": "Electronic check",
+            "cluster_name": "High-Spend Mid-term",
+            "churn_probability": 0.7533472115949852,
+            "ltv": 2880.820309653916
+        }
+    ],
+    "retention_strategies": [
+        {
+            "title": "Contract Conversion Incentives",
+            "impact": "High Impact",
+            "finding": "Month-to-month contracts have a 42.7% churn rate, compared to 11.3% for One-Year and 2.8% for Two-Year contracts.",
+            "action": "Target Month-to-month customers in high-spending segments with a billing credit or 10-15% discount for migrating to 1 or 2-year contracts."
+        },
+        {
+            "title": "Payment Method Auto-Pay Promotion",
+            "impact": "High Impact",
+            "finding": "Electronic Check payments correspond to 45.3% churn, whereas Auto-Pay options (Bank Transfer/Credit Card) have only ~15% churn.",
+            "action": "Offer a $10 one-time incentive credit for signing up for auto-pay. Discourage electronic check payment modes during new onboarding."
+        },
+        {
+            "title": "Value-Add Services Bundling",
+            "impact": "Medium Impact",
+            "finding": "Customers with Online Security and Tech Support churn at much lower rates.",
+            "action": "Promote Fiber Optic bundles that automatically include Online Security and Tech Support, educating users on these stickiness features."
+        },
+        {
+            "title": "High-Spend Mid-term Outreach",
+            "impact": "Medium Impact",
+            "finding": "High-spending, medium-tenure customers (Cluster: High-Spend Mid-term) churn at 48.2% and represent a huge revenue leakage.",
+            "action": "Run dedicated outreach calls for customers in this segment at the 12-month tenure mark to run a courtesy plan optimization check."
+        },
+        {
+            "title": "Proactive At-Risk Outreach",
+            "impact": "High Impact",
+            "finding": "Identified 297 high-value active customers (Monthly Charges >= $80) with a predicted churn probability >= 50%.",
+            "action": "Pass the high_value_at_risk.csv directly to the customer retention team for pre-emptive outreach and retention campaigns."
+        }
+    ]
+}

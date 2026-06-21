@@ -1,0 +1,25 @@
+============================================================
+DATA-DRIVEN CUSTOMER RETENTION STRATEGIES
+============================================================
+
+Based on our exploratory data analysis, cluster profiling, and predictive models, we have identified the key drivers of churn and formulated targeted, data-driven retention strategies:
+
+1. CONTRACT CONVERSION INCENTIVES (High Impact)
+   * Finding: Month-to-month contracts have a staggering 42.7% churn rate compared to 11.3% for One-Year and 2.8% for Two-Year contracts.
+   * Action: Launch an automated campaign targeted at Month-to-month customers, especially those in the "High-Spend Mid-term" segment, offering a 10-15% discount or billing credits if they migrate to a 1-year or 2-year contract.
+
+2. PAYMENT METHOD MIGRATION (High Impact)
+   * Finding: Customers paying via Electronic Check churn at 45.3%, while Automatic Bank Transfers and Credit Cards have only 15-16% churn.
+   * Action: Incentivise customers to sign up for Auto-Pay (Bank Transfer or Credit Card) by offering a one-time $10 credit on their next bill. Phase out or discourage manual electronic check payments during onboarding.
+
+3. TECH SUPPORT AND SECURITY VALUE-ADD BUNDLING (Medium Impact)
+   * Finding: Features like Online Security, Tech Support, and Device Protection are heavily correlated with customer retention.
+   * Action: Bundle Online Security and Tech Support with Fiber Optic Internet services at a marginal discount. Educate new Fiber Optic customers on how to activate these features during onboarding to increase product stickiness.
+
+4. TARGETED OUTREACH FOR THE 'HIGH-SPEND MID-TERM' SEGMENT (Medium Impact)
+   * Finding: This cluster (average tenure ~15 months, monthly charges ~$81) has an alarming 48.2% churn rate. They represent a high-value group that is rapidly churning.
+   * Action: Implement a dedicated customer success outreach program for this cluster before they hit their 12-month mark. Provide them with loyalty rewards or custom plan reviews to ensure they are on the optimal plan.
+
+5. PRE-EMPTIVE RETENTION RUNS FOR HIGH-VALUE AT-RISK CUSTOMERS
+   * Finding: We have identified specific active customers with high monthly charges (>= $80) and predicted churn probabilities >= 50% (saved in high_value_at_risk.csv).
+   * Action: Pass this target list directly to the customer retention team for proactive outreach, offering tailored benefits (e.g., plan upgrades at no extra cost, complimentary streaming subscriptions).

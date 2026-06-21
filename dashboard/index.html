@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn Analysis & Prediction Dashboard</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar / Navigation Header -->
+        <header class="dashboard-header">
+            <div class="logo-area">
+                <i class="fa-solid fa-chart-line logo-icon"></i>
+                <div class="title-meta">
+                    <h1>Teke</h1>
+                    <span class="sub-title">Customer Churn Insights & Prediction Engine</span>
+                </div>
+            </div>
+            <nav class="tab-navigation">
+                <button class="nav-tab active" data-tab="overview"><i class="fa-solid fa-house"></i> Overview</button>
+                <button class="nav-tab" data-tab="eda"><i class="fa-solid fa-magnifying-glass-chart"></i> EDA
+                    Insights</button>
+                <button class="nav-tab" data-tab="segments"><i class="fa-solid fa-users-viewfinder"></i>
+                    Segmentation</button>
+                <button class="nav-tab" data-tab="model"><i class="fa-solid fa-brain"></i> ML Model</button>
+                <button class="nav-tab" data-tab="retention"><i class="fa-solid fa-handshake-angle"></i> Retention &
+                    LTV</button>
+                <button class="nav-tab" data-tab="simulator"><i class="fa-solid fa-sliders"></i> Churn
+                    Simulator</button>
+            </nav>
+        </header>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+
+            <!-- SECTION 1: OVERVIEW -->
+            <section id="overview" class="tab-pane active">
+                <div class="section-header">
+                    <h2>Executive Summary</h2>
+                    <p>High-level key performance metrics and overall business health indicators.</p>
+                </div>
+
+                <!-- Metrics Grid -->
+                <div class="metrics-grid">
+                    <div class="metric-card">
+                        <div class="card-icon"><i class="fa-solid fa-users"></i></div>
+                        <div class="card-data">
+                            <h3>Total Customers</h3>
+                            <div class="value" id="stat-total-customers">-</div>
+                        </div>
+                    </div>
+                    <div class="metric-card warning">
+                        <div class="card-icon"><i class="fa-solid fa-user-minus"></i></div>
+                        <div class="card-data">
+                            <h3>Churned Customers</h3>
+                            <div class="value" id="stat-churned-count">-</div>
+                        </div>
+                    </div>
+                    <div class="metric-card success">
+                        <div class="card-icon"><i class="fa-solid fa-user-check"></i></div>
+                        <div class="card-data">
+                            <h3>Retained Customers</h3>
+                            <div class="value" id="stat-retained-count">-</div>
+                        </div>
+                    </div>
+                    <div class="metric-card danger">
+                        <div class="card-icon"><i class="fa-solid fa-percent"></i></div>
+                        <div class="card-data">
+                            <h3>Overall Churn Rate</h3>
+                            <div class="value" id="stat-churn-rate">-</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="overview-details-grid">
+                    <div class="info-card glass-panel">
+                        <h3><i class="fa-solid fa-chart-pie header-icon"></i> Overall Churn Distribution</h3>
+                        <div class="plot-container">
+                            <img src="plots/churn_rate.png" alt="Overall Churn Rate Pie Chart" class="dashboard-img">
+                        </div>
+                    </div>
+                    <div class="info-card glass-panel">
+                        <h3><i class="fa-solid fa-coins header-icon"></i> Key Financial Metrics</h3>
+                        <div class="financials-box">
+                            <div class="fin-row">
+                                <span class="fin-label">Avg. Monthly Charges:</span>
+                                <span class="fin-val" id="stat-avg-monthly">-</span>
+                            </div>
+                            <div class="fin-row">
+                                <span class="fin-label">Estimated Total Lifetime Value (Portfolio):</span>
+                                <span class="fin-val highlight" id="stat-total-ltv">-</span>
+                            </div>
+                            <div class="fin-row">
+                                <span class="fin-label">Avg. Tenure:</span>
+                                <span class="fin-val" id="stat-avg-tenure">-</span>
+                            </div>
+                        </div>
+                        <div class="note-box">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <p>Customer churn presents a major revenue leakage of approximately <strong>26.5%</strong>.
+                                Shifting month-to-month contracts to annual ones constitutes the largest immediate
+                                retention opportunity.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 2: EDA INSIGHTS -->
+            <section id="eda" class="tab-pane">
+                <div class="section-header">
+                    <h2>Exploratory Data Analysis (EDA)</h2>
+                    <p>Uncovering key patterns and demographic factors that correlate with customer churn.</p>
+                </div>
+
+                <div class="plots-layout">
+                    <div class="plot-card glass-panel">
+                        <h3><i class="fa-solid fa-id-card"></i> Demographic Influence on Churn</h3>
+                        <p class="plot-desc">Analysis of churn across gender, age status, partner status, and dependency
+                            status.</p>
+                        <div class="plot-wrapper">
+                            <img src="plots/demographics_churn.png" alt="Demographics Churn Bar Plots"
+                                class="dashboard-img">
+                        </div>
+                    </div>
+                    <div class="plot-card glass-panel">
+                        <h3><i class="fa-solid fa-calendar-days"></i> Tenure Distribution and Churn</h3>
+                        <p class="plot-desc">Shows high customer loss in the first 1-5 months, followed by stable
+                            retention over long terms.</p>
+                        <div class="plot-wrapper">
+                            <img src="plots/tenure_distribution.png" alt="Tenure Distribution Plot"
+                                class="dashboard-img">
+                        </div>
+                    </div>
+                    <div class="plot-card glass-panel full-width">
+                        <h3><i class="fa-solid fa-file-contract"></i> Contract & Payment Method Drivers</h3>
+                        <p class="plot-desc">Contract types and payment mechanisms are the strongest structural
+                            indicators of churn behavior.</p>
+                        <div class="plot-wrapper">
+                            <img src="plots/contract_payment_churn.png" alt="Contract & Payment Churn Plots"
+                                class="dashboard-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 3: SEGMENTATION -->
+            <section id="segments" class="tab-pane">
+                <div class="section-header">
+                    <h2>Customer Segmentation</h2>
+                    <p>Clustering customers based on tenure, monthly charges, and total charges using K-Means and manual
+                        business rules.</p>
+                </div>
+
+                <div class="segmentation-grid">
+                    <div class="segments-info glass-panel">
+                        <h3><i class="fa-solid fa-network-wired"></i> Unsupervised K-Means Segments</h3>
+                        <p class="p-explain">By scaling tenure and monthly charges, the K-Means algorithm (k=4) divides
+                            our portfolio into four distinct commercial cohorts. Crucially, the <strong>High-Spend
+                                Mid-term</strong> segment represents the highest threat to revenue.</p>
+                        <div class="segments-cards-container" id="kmeans-cards-container">
+                            <!-- Cards populated dynamically by JS -->
+                        </div>
+                    </div>
+                    <div class="segments-plot glass-panel">
+                        <h3><i class="fa-solid fa-circle-dot"></i> K-Means Clusters vs Churn Mapping</h3>
+                        <div class="plot-wrapper">
+                            <img src="plots/kmeans_clusters.png" alt="K-Means Clusters Scatter Plot"
+                                class="dashboard-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 4: ML MODEL -->
+            <section id="model" class="tab-pane">
+                <div class="section-header">
+                    <h2>Predictive Logistic Regression Model</h2>
+                    <p>Details and performance metrics of the machine learning classifier built to predict individual
+                        churn risk.</p>
+                </div>
+
+                <div class="model-metrics-grid">
+                    <div class="metric-mini-card">
+                        <span class="m-val" id="model-val-accuracy">-</span>
+                        <span class="m-lbl">Accuracy</span>
+                    </div>
+                    <div class="metric-mini-card">
+                        <span class="m-val" id="model-val-auc">-</span>
+                        <span class="m-lbl">ROC-AUC Score</span>
+                    </div>
+                    <div class="metric-mini-card">
+                        <span class="m-val" id="model-val-precision">-</span>
+                        <span class="m-lbl">Precision</span>
+                    </div>
+                    <div class="metric-mini-card">
+                        <span class="m-val" id="model-val-recall">-</span>
+                        <span class="m-lbl">Recall</span>
+                    </div>
+                </div>
+
+                <div class="model-plots-layout">
+                    <div class="model-plot-card glass-panel">
+                        <h3><i class="fa-solid fa-table-cells"></i> Confusion Matrix</h3>
+                        <div class="plot-wrapper-small">
+                            <img src="plots/confusion_matrix.png" alt="Model Confusion Matrix" class="dashboard-img">
+                        </div>
+                    </div>
+                    <div class="model-plot-card glass-panel">
+                        <h3><i class="fa-solid fa-chart-line"></i> ROC Curve</h3>
+                        <div class="plot-wrapper-small">
+                            <img src="plots/roc_curve.png" alt="Model ROC Curve" class="dashboard-img">
+                        </div>
+                    </div>
+                    <div class="model-plot-card glass-panel">
+                        <h3><i class="fa-solid fa-ranking-star"></i> Top Predictors</h3>
+                        <div class="plot-wrapper-small">
+                            <img src="plots/feature_importance.png" alt="Feature Importance Plot" class="dashboard-img">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 5: RETENTION & LTV -->
+            <section id="retention" class="tab-pane">
+                <div class="section-header">
+                    <h2>Customer Retention & Lifetime Value (LTV)</h2>
+                    <p>Targeted data-driven recommendations and pre-emptive lists of high-value at-risk customers.</p>
+                </div>
+
+                <div class="retention-grid">
+                    <!-- Recommendation Strategies Panel -->
+                    <div class="retention-left glass-panel">
+                        <h3><i class="fa-solid fa-lightbulb"></i> Recommended Actions</h3>
+                        <div class="strategies-list" id="strategies-container">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+                    </div>
+
+                    <!-- High-Value At-Risk Table -->
+                    <div class="retention-right glass-panel">
+                        <h3><i class="fa-solid fa-triangle-exclamation text-danger"></i> High-Value At-Risk Customers
+                        </h3>
+                        <p class="table-desc">Currently active customers with Monthly Charges >= $80 and a predicted
+                            churn probability >= 50%. Total: <strong id="at-risk-count">-</strong> customers.</p>
+                        <div class="table-wrapper">
+                            <table class="data-table">
+                                <thead>
+                                    <tr>
+                                        <th>Customer ID</th>
+                                        <th>Tenure</th>
+                                        <th>Monthly</th>
+                                        <th>Contract</th>
+                                        <th>Payment Method</th>
+                                        <th>Churn Risk</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="at-risk-table-body">
+                                    <!-- Populated dynamically by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECTION 6: CHURN SIMULATOR -->
+            <section id="simulator" class="tab-pane">
+                <div class="section-header">
+                    <h2>Interactive Churn Prediction Simulator</h2>
+                    <p>Adjust variables below to instantly compute a customer's churn risk using the trained ML model
+                        coefficients in real time.</p>
+                </div>
+
+                <div class="simulator-layout">
+                    <!-- Input Form Panel -->
+                    <form class="simulator-form glass-panel" id="simulator-form" oninput="calculateRisk()">
+                        <h3><i class="fa-solid fa-user-gear"></i> Customer Profile Inputs</h3>
+                        <div class="form-grid">
+
+                            <!-- Demographics -->
+                            <div class="form-group">
+                                <label for="gender">Gender</label>
+                                <select id="gender" name="gender">
+                                    <option value="Male">Male</option>
+                                    <option value="Female">Female</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="SeniorCitizen">Senior Citizen</label>
+                                <select id="SeniorCitizen" name="SeniorCitizen">
+                                    <option value="0">No</option>
+                                    <option value="1">Yes</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="Partner">Has Partner</label>
+                                <select id="Partner" name="Partner">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="Dependents">Has Dependents</label>
+                                <select id="Dependents" name="Dependents">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                </select>
+                            </div>
+
+                            <!-- Tenure Slider -->
+                            <div class="form-group colspan-2">
+                                <label for="tenure">Tenure: <span class="range-val" id="tenure-val">12</span>
+                                    months</label>
+                                <input type="range" id="tenure" name="tenure" min="0" max="72" value="12">
+                            </div>
+
+                            <!-- Core Services -->
+                            <div class="form-group">
+                                <label for="PhoneService">Phone Service</label>
+                                <select id="PhoneService" name="PhoneService">
+                                    <option value="Yes">Yes</option>
+                                    <option value="No">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="MultipleLines">Multiple Lines</label>
+                                <select id="MultipleLines" name="MultipleLines">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No phone service">No phone service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="InternetService">Internet Service</label>
+                                <select id="InternetService" name="InternetService">
+                                    <option value="DSL">DSL</option>
+                                    <option value="Fiber optic" selected>Fiber optic</option>
+                                    <option value="No">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="OnlineSecurity">Online Security</label>
+                                <select id="OnlineSecurity" name="OnlineSecurity">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="OnlineBackup">Online Backup</label>
+                                <select id="OnlineBackup" name="OnlineBackup">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="DeviceProtection">Device Protection</label>
+                                <select id="DeviceProtection" name="DeviceProtection">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="TechSupport">Tech Support</label>
+                                <select id="TechSupport" name="TechSupport">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="StreamingTV">Streaming TV</label>
+                                <select id="StreamingTV" name="StreamingTV">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="StreamingMovies">Streaming Movies</label>
+                                <select id="StreamingMovies" name="StreamingMovies">
+                                    <option value="No">No</option>
+                                    <option value="Yes">Yes</option>
+                                    <option value="No internet service">No internet service</option>
+                                </select>
+                            </div>
+
+                            <!-- Contract & Billing -->
+                            <div class="form-group">
+                                <label for="Contract">Contract Type</label>
+                                <select id="Contract" name="Contract">
+                                    <option value="Month-to-month" selected>Month-to-month</option>
+                                    <option value="One year">One year</option>
+                                    <option value="Two year">Two year</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="PaperlessBilling">Paperless Billing</label>
+                                <select id="PaperlessBilling" name="PaperlessBilling">
+                                    <option value="Yes">Yes</option>
+                                    <option value="No">No</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="PaymentMethod">Payment Method</label>
+                                <select id="PaymentMethod" name="PaymentMethod">
+                                    <option value="Electronic check" selected>Electronic check</option>
+                                    <option value="Mailed check">Mailed check</option>
+                                    <option value="Bank transfer (automatic)">Bank transfer (automatic)</option>
+                                    <option value="Credit card (automatic)">Credit card (automatic)</option>
+                                </select>
+                            </div>
+
+                            <!-- Monthly Charges Slider -->
+                            <div class="form-group colspan-2">
+                                <label for="MonthlyCharges">Monthly Charges: $<span class="range-val"
+                                        id="charges-val">85.00</span></label>
+                                <input type="range" id="MonthlyCharges" name="MonthlyCharges" min="18" max="120"
+                                    step="0.5" value="85">
+                            </div>
+
+                        </div>
+                    </form>
+
+                    <!-- Prediction Gauge Panel -->
+                    <div class="simulator-prediction glass-panel">
+                        <h3><i class="fa-solid fa-gauge-high"></i> Churn Risk Output</h3>
+                        <div class="gauge-container">
+                            <svg viewBox="0 0 100 50" class="gauge">
+                                <path class="gauge-bg" d="M 10 50 A 40 40 0 0 1 90 50" fill="none" stroke="#2D2D44"
+                                    stroke-width="8" stroke-linecap="round" />
+                                <path class="gauge-fill" id="gauge-fill-path" d="M 10 50 A 40 40 0 0 1 90 50"
+                                    fill="none" stroke="url(#gauge-gradient)" stroke-width="8" stroke-linecap="round"
+                                    stroke-dasharray="125.6" stroke-dashoffset="125.6" />
+                                <defs>
+                                    <linearGradient id="gauge-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#00FFCC" />
+                                        <stop offset="50%" stop-color="#FFFF00" />
+                                        <stop offset="100%" stop-color="#FF007F" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                            <div class="gauge-percentage" id="prediction-percentage">0.0%</div>
+                        </div>
+                        <div class="prediction-verdict" id="prediction-verdict">LOW RISK</div>
+                        <div class="prediction-details" id="prediction-details">
+                            This customer shows a very low probability of churning. They are likely satisfied with their
+                            services.
+                        </div>
+
+                        <div class="coefficient-list-box">
+                            <h4><i class="fa-solid fa-magnifying-glass"></i> Key Influencers in this Profile:</h4>
+                            <ul class="key-influencers" id="key-influencers-list">
+                                <!-- Populated dynamically by JS -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Gallery Section at bottom for other plots -->
+        <footer class="dashboard-footer">
+            <p>Teke &copy; 2026. Powered by Logistic Regression.</p>
+        </footer>
+    </div>
+
+    <!-- Load scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
+<!--Built as part of the SaiKet Systems Virtual Internship Project-->
